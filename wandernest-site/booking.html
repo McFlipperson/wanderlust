@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Stay — The Wander Nest Panglao, Bohol</title>
+  <meta name="description" content="Book your stay at The Wander Nest — a luxury private villa compound in Panglao, Bohol, Philippines. Choose from four villa types for couples, families, and groups.">
+  <meta name="robots" content="index, follow">
+
+  <script src="js/password-gate.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "The Wander Nest",
+    "url": "https://thewandernest.com",
+    "telephone": "+639123456789",
+    "email": "hello@thewandernest.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Panglao",
+      "addressRegion": "Bohol",
+      "addressCountry": "PH"
+    },
+    "priceRange": "₱₱–₱₱₱",
+    "checkinTime": "14:00",
+    "checkoutTime": "12:00"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ── NAVIGATION ───────────────────────────── -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="The Wander Nest logo">
+        <span>The Wander Nest</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="accommodations.html">Accommodations</a></li>
+        <li><a href="things-to-do.html">Things To Do</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="booking.html" class="nav-book">Book Now</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-drawer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="accommodations.html">Accommodations</a></li>
+        <li><a href="things-to-do.html">Things To Do</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="booking.html" class="nav-book">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── PAGE HERO ─────────────────────────────── -->
+  <section class="page-hero" style="background-image: url('images/content-pool-hero.jpg');">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="page-hero-eyebrow reveal">Reserve Your Villa</p>
+      <h1 class="reveal">Book Your Stay</h1>
+      <p class="page-hero-sub reveal">Private villa compound in Panglao, Bohol — exclusive bookings for couples, families &amp; groups</p>
+    </div>
+  </section>
+
+  <!-- ── BOOKING SECTION ───────────────────────── -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="booking-layout">
+
+        <!-- ── FORM SIDE ─────────────────────── -->
+        <div class="booking-form-wrap">
+          <div class="section-header" style="text-align: left; margin-bottom: 36px;">
+            <p class="eyebrow">Enquiry Form</p>
+            <h2>Request Availability</h2>
+            <p style="color: var(--text-mid); font-size: 0.92rem; margin-top: 10px;">Fill in your details and preferred dates. Our team will confirm availability and send a quote within a few hours.</p>
+          </div>
+
+          <form class="booking-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name <span class="required-mark">*</span></label>
+                <input type="text" id="first-name" name="first-name" placeholder="Ana" required>
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name <span class="required-mark">*</span></label>
+                <input type="text" id="last-name" name="last-name" placeholder="Santos" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address <span class="required-mark">*</span></label>
+                <input type="email" id="email" name="email" placeholder="ana@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp <span class="required-mark">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+63 912 345 6789" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkin">Check-in Date <span class="required-mark">*</span></label>
+                <input type="date" id="checkin" name="checkin" required>
+              </div>
+              <div class="form-group">
+                <label for="checkout">Check-out Date <span class="required-mark">*</span></label>
+                <input type="date" id="checkout" name="checkout" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="villa">Villa / Accommodation <span class="required-mark">*</span></label>
+                <select id="villa" name="villa" required>
+                  <option value="" disabled selected>Select a villa…</option>
+                  <option value="main-villa">Main Villa — up to 8 guests (₱18,000/night)</option>
+                  <option value="garden-villa">Garden Villa — up to 7 guests (₱14,000/night)</option>
+                  <option value="sunset-villa">Sunset Villa — up to 4 guests (₱10,000/night)</option>
+                  <option value="cabana">Cabana — up to 3 guests (₱5,000/night)</option>
+                  <option value="full-compound">Full Compound — up to 22 guests (enquire for price)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="guests">Number of Guests <span class="required-mark">*</span></label>
+                <input type="number" id="guests" name="guests" placeholder="e.g. 6" min="1" max="22" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="occasion">Occasion / Purpose of Stay</label>
+              <select id="occasion" name="occasion">
+                <option value="" disabled selected>Select (optional)…</option>
+                <option value="leisure">Leisure / Holiday</option>
+                <option value="anniversary">Anniversary / Honeymoon</option>
+                <option value="birthday">Birthday Celebration</option>
+                <option value="barkada">Barkada / Friends Trip</option>
+                <option value="family">Family Reunion</option>
+                <option value="corporate">Corporate Retreat</option>
+                <option value="wedding">Wedding Welcome Party</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="add-ons">Add-ons of Interest</label>
+              <div class="checkbox-group">
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="floating-breakfast"> Floating Pool Breakfast</label>
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="airport-transfer"> Airport Transfer</label>
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="bohol-tour"> Bohol Day Tour</label>
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="island-hopping"> Island Hopping</label>
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="whale-sharks"> Whale Shark Encounter</label>
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="bonfire"> Bonfire Night</label>
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="massage"> In-villa Massage</label>
+                <label class="checkbox-label"><input type="checkbox" name="addon" value="event-styling"> Event Styling</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Special Requests or Questions</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us anything else — dietary requirements, special occasions, early check-in, etc."></textarea>
+            </div>
+
+            <div class="form-group">
+              <p class="form-note">By submitting this form you agree to our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>. This is an enquiry form — no payment is taken at this stage.</p>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full">Send Booking Request</button>
+          </form>
+
+          <!-- Success state -->
+          <div class="booking-success">
+            <div class="success-icon">✓</div>
+            <h3>Request Received!</h3>
+            <p>Thank you for your booking enquiry. Our team will review your dates and get back to you within a few hours — usually sooner.</p>
+            <p>We'll reach out via email and WhatsApp to confirm availability, discuss your add-ons, and arrange a deposit to secure your reservation.</p>
+            <a href="index.html" class="btn btn-gold" style="margin-top: 24px; display: inline-flex;">Back to Home</a>
+          </div>
+        </div>
+
+        <!-- ── INFO SIDE ──────────────────────── -->
+        <div class="booking-info-side">
+
+          <div class="booking-info-card reveal">
+            <h3>Why Book Direct?</h3>
+            <ul class="booking-perks">
+              <li>
+                <span class="perk-icon">✓</span>
+                <span>Best available rate — no platform fees</span>
+              </li>
+              <li>
+                <span class="perk-icon">✓</span>
+                <span>Flexible terms and custom add-ons</span>
+              </li>
+              <li>
+                <span class="perk-icon">✓</span>
+                <span>Direct line to the team for any request</span>
+              </li>
+              <li>
+                <span class="perk-icon">✓</span>
+                <span>Complimentary airport transfer (2+ nights)</span>
+              </li>
+              <li>
+                <span class="perk-icon">✓</span>
+                <span>Early check-in / late check-out (on request)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="booking-info-card reveal">
+            <h3>Villa Quick Reference</h3>
+            <div class="villa-quick-list">
+              <div class="villa-quick-item">
+                <div class="villa-quick-name">Main Villa</div>
+                <div class="villa-quick-detail">Up to 8 guests · ₱18,000/night</div>
+              </div>
+              <div class="villa-quick-item">
+                <div class="villa-quick-name">Garden Villa</div>
+                <div class="villa-quick-detail">Up to 7 guests · ₱14,000/night</div>
+              </div>
+              <div class="villa-quick-item">
+                <div class="villa-quick-name">Sunset Villa</div>
+                <div class="villa-quick-detail">Up to 4 guests · ₱10,000/night</div>
+              </div>
+              <div class="villa-quick-item">
+                <div class="villa-quick-name">Cabana</div>
+                <div class="villa-quick-detail">2–3 guests · ₱5,000/night</div>
+              </div>
+              <div class="villa-quick-item highlight">
+                <div class="villa-quick-name">Full Compound</div>
+                <div class="villa-quick-detail">Up to 22 guests · Price on request</div>
+              </div>
+            </div>
+            <a href="accommodations.html" class="btn-text-link" style="margin-top: 16px; display: inline-block;">View full villa details →</a>
+          </div>
+
+          <div class="booking-info-card reveal">
+            <h3>Check-in Information</h3>
+            <div class="checkin-detail">
+              <div class="checkin-row">
+                <span class="checkin-label">Check-in</span>
+                <span class="checkin-value">2:00 PM</span>
+              </div>
+              <div class="checkin-row">
+                <span class="checkin-label">Check-out</span>
+                <span class="checkin-value">12:00 noon</span>
+              </div>
+              <div class="checkin-row">
+                <span class="checkin-label">Minimum stay</span>
+                <span class="checkin-value">1 night</span>
+              </div>
+              <div class="checkin-row">
+                <span class="checkin-label">Deposit</span>
+                <span class="checkin-value">50% to confirm</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-info-card reveal">
+            <h3>Have Questions?</h3>
+            <p style="font-size: 0.88rem; color: var(--text-mid); margin-bottom: 16px;">Our team is available daily. Reach out anytime:</p>
+            <div class="contact-quick">
+              <a href="tel:+639123456789" class="contact-quick-item">
+                <span class="contact-quick-icon">📞</span>
+                <span>+63 912 345 6789</span>
+              </a>
+              <a href="mailto:hello@thewandernest.com" class="contact-quick-item">
+                <span class="contact-quick-icon">✉</span>
+                <span>hello@thewandernest.com</span>
+              </a>
+            </div>
+            <a href="faq.html" class="btn-text-link" style="margin-top: 16px; display: inline-block;">Read FAQ →</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="The Wander Nest logo" class="footer-logo">
+        <p>A luxury private villa compound in Panglao, Bohol, Philippines. Rated 4.9★ on Google and Airbnb Superhost.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="accommodations.html">Accommodations</a></li>
+          <li><a href="things-to-do.html">Things To Do</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Plan Your Stay</h4>
+        <ul>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="how-to-get-here.html">How To Get Here</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Panglao, Bohol, Philippines</p>
+        <p><a href="tel:+639123456789">+63 912 345 6789</a></p>
+        <p><a href="mailto:hello@thewandernest.com">hello@thewandernest.com</a></p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 The Wander Nest. All rights reserved.</p>
+    </div>
+  </footer>
+
+  
+<script src="js/main.js"></script>
+</body>
+</html>

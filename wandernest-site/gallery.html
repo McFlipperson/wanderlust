@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery — The Wander Nest Panglao</title>
+  <meta name="description" content="Browse photos of The Wander Nest — a luxury private villa in Panglao, Bohol, Philippines. See our pool, villas, bar, cabana, and tropical gardens.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Photo Gallery — The Wander Nest Panglao">
+  <meta property="og:description" content="Luxury private villa in Panglao, Bohol. Pool villas, open-air bar, and lush tropical grounds.">
+  <meta property="og:image" content="images/gallery-pool-1.jpg">
+  <meta property="og:type" content="website">
+
+  <script src="js/password-gate.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "The Wander Nest Photo Gallery",
+    "description": "Photos of The Wander Nest luxury private villa compound in Panglao, Bohol, Philippines — pool, villas, bar, cabana, gardens, and event spaces.",
+    "url": "https://thewandernest.com/gallery.html",
+    "author": {
+      "@type": "Organization",
+      "name": "The Wander Nest",
+      "url": "https://thewandernest.com"
+    },
+    "about": {
+      "@type": "LodgingBusiness",
+      "name": "The Wander Nest",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Panglao",
+        "addressRegion": "Bohol",
+        "addressCountry": "PH"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ── NAVIGATION ───────────────────────────── -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="The Wander Nest logo">
+        <span>The Wander Nest</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="accommodations.html">Accommodations</a></li>
+        <li><a href="things-to-do.html">Things To Do</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="booking.html" class="nav-book">Book Now</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-drawer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="accommodations.html">Accommodations</a></li>
+        <li><a href="things-to-do.html">Things To Do</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="booking.html" class="nav-book">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── PAGE HERO ─────────────────────────────── -->
+  <section class="page-hero" style="background-image: url('images/gallery-pool-1.jpg');">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="page-hero-eyebrow reveal">Visuals</p>
+      <h1 class="reveal">Photo Gallery</h1>
+      <p class="page-hero-sub reveal">A glimpse into life at The Wander Nest — Panglao's premier private villa compound</p>
+    </div>
+  </section>
+
+  <!-- ── GALLERY FILTERS ───────────────────────── -->
+  <section class="gallery-section section-pad">
+    <div class="container">
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="pool">Pool & Grounds</button>
+        <button class="filter-btn" data-filter="main-villa">Main Villa</button>
+        <button class="filter-btn" data-filter="garden-villa">Garden Villa</button>
+        <button class="filter-btn" data-filter="sunset-villa">Sunset Villa</button>
+        <button class="filter-btn" data-filter="cabana">Cabana</button>
+        <button class="filter-btn" data-filter="bar">Bar & Dining</button>
+      </div>
+
+      <div class="gallery-grid">
+
+        <!-- Pool & Grounds -->
+        <div class="gallery-item reveal" data-category="pool" data-src="images/gallery-pool-1.jpg" data-alt="Infinity-edge pool at The Wander Nest, Panglao">
+          <img src="images/gallery-pool-1.jpg" alt="Infinity-edge pool at The Wander Nest, Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="pool" data-src="images/gallery-pool-2.jpg" data-alt="Pool deck with sun loungers at The Wander Nest">
+          <img src="images/gallery-pool-2.jpg" alt="Pool deck with sun loungers at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="pool" data-src="images/gallery-pool-3.jpg" data-alt="Pool area at The Wander Nest Panglao, Bohol">
+          <img src="images/gallery-pool-3.jpg" alt="Pool area at The Wander Nest Panglao, Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="pool" data-src="images/content-pool-hero.jpg" data-alt="Aerial view of pool compound at The Wander Nest">
+          <img src="images/content-pool-hero.jpg" alt="Aerial view of pool compound at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="pool" data-src="images/content-pool-deck.jpg" data-alt="Pool deck lounging area at The Wander Nest">
+          <img src="images/content-pool-deck.jpg" alt="Pool deck lounging area at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="pool" data-src="images/content-pool-area.jpg" data-alt="Full pool view with tropical garden backdrop">
+          <img src="images/content-pool-area.jpg" alt="Full pool view with tropical garden backdrop" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="pool" data-src="images/content-exterior-front.jpg" data-alt="Front exterior of The Wander Nest compound">
+          <img src="images/content-exterior-front.jpg" alt="Front exterior of The Wander Nest compound" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="pool" data-src="images/content-property-overview.jpg" data-alt="Property overview of The Wander Nest, Panglao">
+          <img src="images/content-property-overview.jpg" alt="Property overview of The Wander Nest, Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Pool &amp; Grounds</span></div>
+        </div>
+
+        <!-- Main Villa -->
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/gallery-main-villa-1.jpg" data-alt="Main Villa living room at The Wander Nest">
+          <img src="images/gallery-main-villa-1.jpg" alt="Main Villa living room at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/gallery-main-villa-2.jpg" data-alt="Main Villa bedroom — The Wander Nest Panglao">
+          <img src="images/gallery-main-villa-2.jpg" alt="Main Villa bedroom — The Wander Nest Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/gallery-main-villa-3.jpg" data-alt="Main Villa interior space with modern tropical design">
+          <img src="images/gallery-main-villa-3.jpg" alt="Main Villa interior space with modern tropical design" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/gallery-main-villa-4.jpg" data-alt="Main Villa loft area at The Wander Nest">
+          <img src="images/gallery-main-villa-4.jpg" alt="Main Villa loft area at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/gallery-main-villa-5.jpg" data-alt="Main Villa bathroom — private luxury villa Panglao">
+          <img src="images/gallery-main-villa-5.jpg" alt="Main Villa bathroom — private luxury villa Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/gallery-main-villa-6.jpg" data-alt="Main Villa kitchen and dining area">
+          <img src="images/gallery-main-villa-6.jpg" alt="Main Villa kitchen and dining area" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/gallery-main-villa-7.jpg" data-alt="Main Villa exterior patio — The Wander Nest">
+          <img src="images/gallery-main-villa-7.jpg" alt="Main Villa exterior patio — The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/content-main-villa-living-room.jpg" data-alt="Main Villa open-plan living room at The Wander Nest">
+          <img src="images/content-main-villa-living-room.jpg" alt="Main Villa open-plan living room at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/content-loft.jpg" data-alt="Loft sleeping area in the Main Villa">
+          <img src="images/content-loft.jpg" alt="Loft sleeping area in the Main Villa" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/content-bedroom.jpg" data-alt="Master bedroom in the Main Villa, The Wander Nest">
+          <img src="images/content-bedroom.jpg" alt="Master bedroom in the Main Villa, The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="main-villa" data-src="images/content-kitchen.jpg" data-alt="Fully equipped kitchen in the Main Villa">
+          <img src="images/content-kitchen.jpg" alt="Fully equipped kitchen in the Main Villa" loading="lazy">
+          <div class="gallery-overlay"><span>Main Villa</span></div>
+        </div>
+
+        <!-- Garden Villa -->
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-1.jpg" data-alt="Garden Villa at The Wander Nest, Panglao">
+          <img src="images/gallery-garden-villa-1.jpg" alt="Garden Villa at The Wander Nest, Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-2.jpg" data-alt="Garden Villa bedroom — luxury villa Bohol">
+          <img src="images/gallery-garden-villa-2.jpg" alt="Garden Villa bedroom — luxury villa Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-3.jpg" data-alt="Garden Villa interior with tropical garden view">
+          <img src="images/gallery-garden-villa-3.jpg" alt="Garden Villa interior with tropical garden view" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-4.jpg" data-alt="Garden Villa lounge area at The Wander Nest">
+          <img src="images/gallery-garden-villa-4.jpg" alt="Garden Villa lounge area at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-5.jpg" data-alt="Garden Villa bathroom — The Wander Nest Panglao">
+          <img src="images/gallery-garden-villa-5.jpg" alt="Garden Villa bathroom — The Wander Nest Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-6.jpg" data-alt="Garden Villa exterior with lush greenery">
+          <img src="images/gallery-garden-villa-6.jpg" alt="Garden Villa exterior with lush greenery" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-7.jpg" data-alt="Garden Villa private terrace — The Wander Nest">
+          <img src="images/gallery-garden-villa-7.jpg" alt="Garden Villa private terrace — The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="garden-villa" data-src="images/gallery-garden-villa-8.jpg" data-alt="Garden Villa dining and living — The Wander Nest Bohol">
+          <img src="images/gallery-garden-villa-8.jpg" alt="Garden Villa dining and living — The Wander Nest Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Garden Villa</span></div>
+        </div>
+
+        <!-- Sunset Villa -->
+        <div class="gallery-item reveal" data-category="sunset-villa" data-src="images/gallery-sunset-villa-1.jpg" data-alt="Sunset Villa at The Wander Nest Panglao">
+          <img src="images/gallery-sunset-villa-1.jpg" alt="Sunset Villa at The Wander Nest Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Sunset Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="sunset-villa" data-src="images/gallery-sunset-villa-2.jpg" data-alt="Sunset Villa bedroom — The Wander Nest Bohol">
+          <img src="images/gallery-sunset-villa-2.jpg" alt="Sunset Villa bedroom — The Wander Nest Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Sunset Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="sunset-villa" data-src="images/gallery-sunset-villa-3.jpg" data-alt="Sunset Villa interior — modern tropical design Panglao">
+          <img src="images/gallery-sunset-villa-3.jpg" alt="Sunset Villa interior — modern tropical design Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Sunset Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="sunset-villa" data-src="images/gallery-sunset-villa-4.jpg" data-alt="Sunset Villa lounge — The Wander Nest">
+          <img src="images/gallery-sunset-villa-4.jpg" alt="Sunset Villa lounge — The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Sunset Villa</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="sunset-villa" data-src="images/gallery-sunset-villa-5.jpg" data-alt="Sunset Villa private bathroom at The Wander Nest">
+          <img src="images/gallery-sunset-villa-5.jpg" alt="Sunset Villa private bathroom at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Sunset Villa</span></div>
+        </div>
+
+        <!-- Cabana -->
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-1.jpg" data-alt="Cabana exterior at The Wander Nest Panglao">
+          <img src="images/gallery-cabana-1.jpg" alt="Cabana exterior at The Wander Nest Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-2.jpg" data-alt="Cabana interior — cozy tropical studio Panglao">
+          <img src="images/gallery-cabana-2.jpg" alt="Cabana interior — cozy tropical studio Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-3.jpg" data-alt="Cabana bedroom at The Wander Nest Bohol">
+          <img src="images/gallery-cabana-3.jpg" alt="Cabana bedroom at The Wander Nest Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-4.jpg" data-alt="Cabana cozy nook — The Wander Nest private villa">
+          <img src="images/gallery-cabana-4.jpg" alt="Cabana cozy nook — The Wander Nest private villa" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-5.jpg" data-alt="Cabana bathroom — boutique villa Panglao">
+          <img src="images/gallery-cabana-5.jpg" alt="Cabana bathroom — boutique villa Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-6.jpg" data-alt="Cabana patio area with garden view">
+          <img src="images/gallery-cabana-6.jpg" alt="Cabana patio area with garden view" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-7.jpg" data-alt="Cabana details — The Wander Nest Panglao">
+          <img src="images/gallery-cabana-7.jpg" alt="Cabana details — The Wander Nest Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/gallery-cabana-8.jpg" data-alt="Cabana exterior at night — The Wander Nest Bohol">
+          <img src="images/gallery-cabana-8.jpg" alt="Cabana exterior at night — The Wander Nest Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cabana" data-src="images/content-cabana-exterior.jpg" data-alt="Cabana full exterior view — The Wander Nest">
+          <img src="images/content-cabana-exterior.jpg" alt="Cabana full exterior view — The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Cabana</span></div>
+        </div>
+
+        <!-- Bar & Dining -->
+        <div class="gallery-item reveal" data-category="bar" data-src="images/gallery-bar-1.jpg" data-alt="Open-air bar at The Wander Nest Panglao">
+          <img src="images/gallery-bar-1.jpg" alt="Open-air bar at The Wander Nest Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/gallery-bar-2.jpg" data-alt="Bar cocktails and sunset ambiance — The Wander Nest">
+          <img src="images/gallery-bar-2.jpg" alt="Bar cocktails and sunset ambiance — The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/gallery-bar-3.jpg" data-alt="Evening bar scene at The Wander Nest Bohol">
+          <img src="images/gallery-bar-3.jpg" alt="Evening bar scene at The Wander Nest Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/content-bar.jpg" data-alt="Full bar setup — The Wander Nest private villa Panglao">
+          <img src="images/content-bar.jpg" alt="Full bar setup — The Wander Nest private villa Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/content-breakfast-floating.jpg" data-alt="Floating pool breakfast at The Wander Nest">
+          <img src="images/content-breakfast-floating.jpg" alt="Floating pool breakfast at The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/content-breakfast-plated.jpg" alt="Plated breakfast served at The Wander Nest Panglao">
+          <img src="images/content-breakfast-plated.jpg" alt="Plated breakfast served at The Wander Nest Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/content-bonfire.jpg" data-alt="Bonfire night at The Wander Nest villa Panglao">
+          <img src="images/content-bonfire.jpg" alt="Bonfire night at The Wander Nest villa Panglao" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/content-food-delivery.jpg" data-alt="Curated food delivery options — The Wander Nest">
+          <img src="images/content-food-delivery.jpg" alt="Curated food delivery options — The Wander Nest" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bar" data-src="images/content-events.jpg" data-alt="Private event setup at The Wander Nest Bohol">
+          <img src="images/content-events.jpg" alt="Private event setup at The Wander Nest Bohol" loading="lazy">
+          <div class="gallery-overlay"><span>Bar &amp; Dining</span></div>
+        </div>
+
+      </div><!-- /.gallery-grid -->
+
+    </div>
+  </section>
+
+  <!-- ── LIGHTBOX ───────────────────────────────── -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous">&#8249;</button>
+    <img class="lightbox-img" src="" alt="">
+    <button class="lightbox-next" aria-label="Next">&#8250;</button>
+  </div>
+
+  <!-- ── BOOKING CTA ────────────────────────────── -->
+  <section class="cta-strip reveal">
+    <div class="container cta-inner">
+      <div>
+        <h2>Ready to experience The Wander Nest?</h2>
+        <p>Private villa compound in Panglao, Bohol — available for exclusive bookings.</p>
+      </div>
+      <a href="booking.html" class="btn btn-gold">Check Availability</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="The Wander Nest logo" class="footer-logo">
+        <p>A luxury private villa compound in Panglao, Bohol, Philippines. Rated 4.9★ on Google and Airbnb Superhost.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="accommodations.html">Accommodations</a></li>
+          <li><a href="things-to-do.html">Things To Do</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Plan Your Stay</h4>
+        <ul>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="how-to-get-here.html">How To Get Here</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Panglao, Bohol, Philippines</p>
+        <p><a href="tel:+639123456789">+63 912 345 6789</a></p>
+        <p><a href="mailto:hello@thewandernest.com">hello@thewandernest.com</a></p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 The Wander Nest. All rights reserved.</p>
+    </div>
+  </footer>
+
+  
+<script src="js/main.js"></script>
+</body>
+</html>
