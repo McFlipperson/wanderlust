@@ -1,0 +1,65 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/rooms"
+  to = "/accommodations.html"
+  status = 301
+
+[[redirects]]
+  from = "/villas"
+  to = "/accommodations.html"
+  status = 301
+
+[[redirects]]
+  from = "/activities"
+  to = "/things-to-do.html"
+  status = 301
+
+[[redirects]]
+  from = "/photos"
+  to = "/gallery.html"
+  status = 301
+
+[[redirects]]
+  from = "/book"
+  to = "/booking.html"
+  status = 301
+
+[[redirects]]
+  from = "/reserve"
+  to = "/booking.html"
+  status = 301
+
+[[redirects]]
+  from = "/directions"
+  to = "/how-to-get-here.html"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
